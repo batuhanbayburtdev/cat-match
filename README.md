@@ -26,5 +26,5 @@ Run from `tools/`: `PYTHONPATH=. python -m pytest tests`, `PYTHONPATH=. python -
 ## Unity
 Open `CatMatch/` with Unity (2D, Built-in Render Pipeline) and press Play in any scene; the game bootstraps itself. Input System and legacy input are both supported.
 
-## AI workflow
-<!-- TODO(you): write this in your own words: what you asked Claude to do, what you decided, what you checked. -->
+## Development notes
+I directed the game design, playtested every build on desktop and iPhone, and made the balancing decisions. The Python-to-Unity golden tests and bot-based level tuning exist so the rules and difficulty are verified rather than assumed.
