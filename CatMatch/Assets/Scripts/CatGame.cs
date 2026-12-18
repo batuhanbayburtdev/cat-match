@@ -614,7 +614,7 @@ namespace CatMatch
         GUIStyle sLabel, sBtn, sBig;
         void Styles()
         {
-            int fs = Mathf.Max(14, Screen.height / 38);
+            int fs = Mathf.Max(14, Mathf.RoundToInt(Mathf.Min(Screen.height / 38f, Screen.width / 20f)));
             if (sLabel == null) { sLabel = new GUIStyle(GUI.skin.label); sBtn = new GUIStyle(GUI.skin.button); sBig = new GUIStyle(GUI.skin.label); }
             sLabel.fontSize = fs; sLabel.normal.textColor = Color.white; sLabel.alignment = TextAnchor.MiddleLeft;
             sBtn.fontSize = fs; sBtn.fontStyle = FontStyle.Bold;
@@ -634,7 +634,7 @@ namespace CatMatch
         {
             if (levels == null) return;
             Styles();
-            float W = Screen.width, H = Screen.height, u = H / 38f;
+            float W = Screen.width, H = Screen.height, u = Mathf.Min(H / 38f, W / 20f);   // phone-safe unit
             if (state == "title")
             {
                 Dim(0.35f);
@@ -677,12 +677,13 @@ namespace CatMatch
                 {
                     float ry = u * 8 + t * u * 6.5f;
                     var pc1 = GUI.color; GUI.color = new Color(0.17f, 0.14f, 0.27f, 1f);
-                    GUI.DrawTexture(new Rect(W / 2 - u * 14, ry, u * 28, u * 5.5f), whiteTex);
+                    float pw = Mathf.Min(u * 28f, W - u), px = W / 2 - pw / 2;
+                    GUI.DrawTexture(new Rect(px, ry, pw, u * 5.5f), whiteTex);
                     GUI.color = pc1;
-                    GUI.Label(new Rect(W / 2 - u * 13, ry + u * 0.3f, u * 18, u * 2.2f), BName[t] + "   (owned: " + inv[t] + ")", sLabel);
-                    GUI.Label(new Rect(W / 2 - u * 13, ry + u * 2.6f, u * 18, u * 2.2f), BDesc[t], sLabel);
+                    GUI.Label(new Rect(px + u * 0.5f, ry + u * 0.3f, pw - u * 8.5f, u * 2.2f), BName[t] + " (x" + inv[t] + ")", sLabel);
+                    GUI.Label(new Rect(px + u * 0.5f, ry + u * 2.6f, pw - u * 8.5f, u * 2.2f), BDesc[t], new GUIStyle(sLabel) { fontSize = Mathf.RoundToInt(sLabel.fontSize * 0.7f), wordWrap = true });
                     GUI.enabled = coins >= Price[t];
-                    if (GUI.Button(new Rect(W / 2 + u * 6, ry + u * 1.2f, u * 7.5f, u * 3f), "Buy " + Price[t] + "c", sBtn)) { coins -= Price[t]; inv[t]++; SaveEco(); CatSfx.Play("pop"); }
+                    if (GUI.Button(new Rect(px + pw - u * 7.5f, ry + u * 1.2f, u * 7f, u * 3f), "Buy " + Price[t] + "c", sBtn)) { coins -= Price[t]; inv[t]++; SaveEco(); CatSfx.Play("pop"); }
                     GUI.enabled = true;
                 }
                 if (GUI.Button(new Rect(W / 2 - u * 4, u * 8 + 3 * u * 6.5f + u, u * 8, u * 3), "Back", sBtn)) state = storeBack;
@@ -705,7 +706,7 @@ namespace CatMatch
                 for (int t = 0; t < 3; t++)
                 {
                     Rect br = wide ? new Rect(u, H * 0.32f + t * u * 4.2f, u * 9, u * 3.6f)
-                                   : new Rect(W / 2 - u * 14.5f + t * u * 10, H - u * 4.4f, u * 9, u * 3.6f);
+                                   : new Rect(u * 0.6f + t * ((W - u * 1.2f - u * 1.2f) / 3f + u * 0.6f), H - u * 4.8f, (W - u * 1.2f - u * 1.2f) / 3f, u * 3.6f);
                     string lab = (t == 1 && hammerMode) ? "Cancel" : BName[t] + "\n" + (inv[t] > 0 ? "x" + inv[t] : Price[t] + "c");
                     GUI.enabled = !busy;
                     if (GUI.Button(br, lab, sBtn)) { if (t == 0) UseMoves(); else if (t == 1) UseHammer(); else UseShuffle(); }
@@ -728,7 +729,7 @@ namespace CatMatch
                 float by0 = u * 6.2f;
                 if (ScoreOnly(lv))
                 {
-                    float bx = u, bw0 = W - u * 2, bh = u * 0.9f;
+                    float bx = u * 2f, bw0 = W - u * 4f, bh = u * 0.9f;
                     float max = lv.scoreGoal * Star3;
                     var pc0 = GUI.color;
                     GUI.color = new Color(1, 1, 1, 0.18f);
