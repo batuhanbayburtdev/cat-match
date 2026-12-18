@@ -1,0 +1,928 @@
+[
+ {
+  "id": 1,
+  "kind": "score",
+  "w": 8,
+  "h": 8,
+  "breeds": 4,
+  "moves": 14,
+  "goals": {
+   "score": 21600
+  },
+  "ice": [],
+  "crates": [],
+  "item_cols": [],
+  "stats": {
+   "target": 0.89,
+   "greedy_win": 0.95,
+   "random_win": 0.16,
+   "moves_left": 5.7,
+   "score_mean": 25815
+  }
+ },
+ {
+  "id": 2,
+  "kind": "score",
+  "w": 8,
+  "h": 8,
+  "breeds": 4,
+  "moves": 15,
+  "goals": {
+   "score": 23600
+  },
+  "ice": [],
+  "crates": [],
+  "item_cols": [],
+  "stats": {
+   "target": 0.88,
+   "greedy_win": 0.96,
+   "random_win": 0.14,
+   "moves_left": 6.1,
+   "score_mean": 26936
+  }
+ },
+ {
+  "id": 3,
+  "kind": "ice",
+  "w": 8,
+  "h": 8,
+  "breeds": 4,
+  "moves": 12,
+  "goals": {
+   "ice": true
+  },
+  "ice": [
+   60,
+   61,
+   62,
+   63
+  ],
+  "crates": [],
+  "item_cols": [],
+  "stats": {
+   "target": 0.86,
+   "greedy_win": 0.9,
+   "random_win": 0.34,
+   "moves_left": 5.6,
+   "score_mean": 15861
+  }
+ },
+ {
+  "id": 4,
+  "kind": "score",
+  "w": 8,
+  "h": 8,
+  "breeds": 5,
+  "moves": 16,
+  "goals": {
+   "score": 7800
+  },
+  "ice": [],
+  "crates": [],
+  "item_cols": [],
+  "stats": {
+   "target": 0.85,
+   "greedy_win": 0.84,
+   "random_win": 0.08,
+   "moves_left": 5.9,
+   "score_mean": 8477
+  }
+ },
+ {
+  "id": 5,
+  "kind": "crates",
+  "w": 8,
+  "h": 8,
+  "breeds": 5,
+  "moves": 12,
+  "goals": {
+   "crates": true
+  },
+  "ice": [],
+  "crates": [
+   8,
+   11,
+   21,
+   24,
+   34,
+   37,
+   50
+  ],
+  "item_cols": [],
+  "stats": {
+   "target": 0.69,
+   "greedy_win": 0.98,
+   "random_win": 0.61,
+   "moves_left": 6.9,
+   "score_mean": 4073
+  }
+ },
+ {
+  "id": 6,
+  "kind": "ice+score",
+  "w": 8,
+  "h": 8,
+  "breeds": 5,
+  "moves": 36,
+  "goals": {
+   "ice": true
+  },
+  "ice": [
+   59,
+   60,
+   61,
+   62,
+   63
+  ],
+  "crates": [],
+  "item_cols": [],
+  "stats": {
+   "target": 0.91,
+   "greedy_win": 0.9,
+   "random_win": 0.46,
+   "moves_left": 20.1,
+   "score_mean": 12681
+  }
+ },
+ {
+  "id": 7,
+  "kind": "items",
+  "w": 8,
+  "h": 8,
+  "breeds": 5,
+  "moves": 32,
+  "goals": {
+   "fish": 2
+  },
+  "ice": [],
+  "crates": [],
+  "item_cols": [
+   1,
+   3,
+   4,
+   6
+  ],
+  "stats": {
+   "target": 0.82,
+   "greedy_win": 0.87,
+   "random_win": 0.33,
+   "moves_left": 16.6,
+   "score_mean": 11088
+  }
+ },
+ {
+  "id": 8,
+  "kind": "crates+ice",
+  "w": 8,
+  "h": 8,
+  "breeds": 5,
+  "moves": 28,
+  "goals": {
+   "ice": true,
+   "crates": true
+  },
+  "ice": [
+   58,
+   59,
+   60,
+   61,
+   62,
+   63
+  ],
+  "crates": [
+   17,
+   19,
+   24,
+   27,
+   30,
+   33,
+   48,
+   54
+  ],
+  "item_cols": [],
+  "stats": {
+   "target": 0.8,
+   "greedy_win": 0.82,
+   "random_win": 0.16,
+   "moves_left": 14.3,
+   "score_mean": 13353
+  }
+ },
+ {
+  "id": 9,
+  "kind": "items+crates",
+  "w": 8,
+  "h": 8,
+  "breeds": 5,
+  "moves": 30,
+  "goals": {
+   "crates": true,
+   "fish": 2
+  },
+  "ice": [],
+  "crates": [
+   10,
+   11,
+   35,
+   36,
+   45,
+   53
+  ],
+  "item_cols": [
+   1,
+   3,
+   4,
+   6
+  ],
+  "stats": {
+   "target": 0.79,
+   "greedy_win": 0.86,
+   "random_win": 0.26,
+   "moves_left": 15.2,
+   "score_mean": 9876
+  }
+ },
+ {
+  "id": 10,
+  "kind": "crates+ice",
+  "w": 8,
+  "h": 8,
+  "breeds": 5,
+  "moves": 19,
+  "goals": {
+   "ice": true,
+   "crates": true
+  },
+  "ice": [
+   58,
+   59,
+   60,
+   61,
+   62,
+   63
+  ],
+  "crates": [
+   14,
+   16,
+   27,
+   32,
+   36,
+   40,
+   42,
+   43,
+   50
+  ],
+  "item_cols": [],
+  "stats": {
+   "target": 0.63,
+   "greedy_win": 0.66,
+   "random_win": 0.07,
+   "moves_left": 7.8,
+   "score_mean": 10935
+  }
+ },
+ {
+  "id": 11,
+  "kind": "score",
+  "w": 8,
+  "h": 8,
+  "breeds": 5,
+  "moves": 19,
+  "goals": {
+   "score": 9900
+  },
+  "ice": [],
+  "crates": [],
+  "item_cols": [],
+  "stats": {
+   "target": 0.85,
+   "greedy_win": 0.82,
+   "random_win": 0.07,
+   "moves_left": 6.6,
+   "score_mean": 10414
+  }
+ },
+ {
+  "id": 12,
+  "kind": "score",
+  "w": 8,
+  "h": 8,
+  "breeds": 5,
+  "moves": 20,
+  "goals": {
+   "score": 11800
+  },
+  "ice": [],
+  "crates": [],
+  "item_cols": [],
+  "stats": {
+   "target": 0.76,
+   "greedy_win": 0.73,
+   "random_win": 0.06,
+   "moves_left": 6.4,
+   "score_mean": 11890
+  }
+ },
+ {
+  "id": 13,
+  "kind": "ice",
+  "w": 8,
+  "h": 8,
+  "breeds": 5,
+  "moves": 28,
+  "goals": {
+   "ice": true
+  },
+  "ice": [
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63
+  ],
+  "crates": [],
+  "item_cols": [],
+  "stats": {
+   "target": 0.74,
+   "greedy_win": 0.79,
+   "random_win": 0.22,
+   "moves_left": 12.7,
+   "score_mean": 12889
+  }
+ },
+ {
+  "id": 14,
+  "kind": "score",
+  "w": 8,
+  "h": 8,
+  "breeds": 5,
+  "moves": 21,
+  "goals": {
+   "score": 12800
+  },
+  "ice": [],
+  "crates": [],
+  "item_cols": [],
+  "stats": {
+   "target": 0.73,
+   "greedy_win": 0.7,
+   "random_win": 0.05,
+   "moves_left": 6.7,
+   "score_mean": 12815
+  }
+ },
+ {
+  "id": 15,
+  "kind": "items+ice",
+  "w": 8,
+  "h": 8,
+  "breeds": 5,
+  "moves": 27,
+  "goals": {
+   "ice": true,
+   "fish": 3
+  },
+  "ice": [
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63
+  ],
+  "crates": [],
+  "item_cols": [
+   1,
+   3,
+   4,
+   6
+  ],
+  "stats": {
+   "target": 0.57,
+   "greedy_win": 0.56,
+   "random_win": 0.09,
+   "moves_left": 11.1,
+   "score_mean": 12071
+  }
+ },
+ {
+  "id": 16,
+  "kind": "ice+score",
+  "w": 8,
+  "h": 8,
+  "breeds": 5,
+  "moves": 32,
+  "goals": {
+   "ice": true
+  },
+  "ice": [
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63
+  ],
+  "crates": [],
+  "item_cols": [],
+  "stats": {
+   "target": 0.79,
+   "greedy_win": 0.81,
+   "random_win": 0.23,
+   "moves_left": 15.3,
+   "score_mean": 14229
+  }
+ },
+ {
+  "id": 17,
+  "kind": "items",
+  "w": 8,
+  "h": 8,
+  "breeds": 5,
+  "moves": 23,
+  "goals": {
+   "fish": 3
+  },
+  "ice": [],
+  "crates": [],
+  "item_cols": [
+   1,
+   3,
+   4,
+   6
+  ],
+  "stats": {
+   "target": 0.7,
+   "greedy_win": 0.68,
+   "random_win": 0.12,
+   "moves_left": 9.9,
+   "score_mean": 10235
+  }
+ },
+ {
+  "id": 18,
+  "kind": "crates+ice",
+  "w": 8,
+  "h": 8,
+  "breeds": 6,
+  "moves": 45,
+  "goals": {
+   "ice": true,
+   "crates": true
+  },
+  "ice": [
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63
+  ],
+  "crates": [
+   9,
+   11,
+   16,
+   18,
+   24,
+   26,
+   28,
+   38,
+   47,
+   48,
+   50,
+   52
+  ],
+  "item_cols": [],
+  "stats": {
+   "target": 0.68,
+   "greedy_win": 0.59,
+   "random_win": 0.08,
+   "moves_left": 18.0,
+   "score_mean": 12149
+  }
+ },
+ {
+  "id": 19,
+  "kind": "items+crates",
+  "w": 8,
+  "h": 8,
+  "breeds": 6,
+  "moves": 45,
+  "goals": {
+   "crates": true,
+   "fish": 3
+  },
+  "ice": [],
+  "crates": [
+   9,
+   23,
+   27,
+   32,
+   35,
+   49,
+   52,
+   53,
+   54
+  ],
+  "item_cols": [
+   1,
+   3,
+   4,
+   6
+  ],
+  "stats": {
+   "target": 0.67,
+   "greedy_win": 0.52,
+   "random_win": 0.15,
+   "moves_left": 19.5,
+   "score_mean": 9176
+  }
+ },
+ {
+  "id": 20,
+  "kind": "crates+ice",
+  "w": 8,
+  "h": 8,
+  "breeds": 6,
+  "moves": 45,
+  "goals": {
+   "ice": true,
+   "crates": true
+  },
+  "ice": [
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63
+  ],
+  "crates": [
+   10,
+   12,
+   19,
+   20,
+   23,
+   25,
+   26,
+   27,
+   28,
+   47,
+   50,
+   53
+  ],
+  "item_cols": [],
+  "stats": {
+   "target": 0.51,
+   "greedy_win": 0.51,
+   "random_win": 0.09,
+   "moves_left": 15.4,
+   "score_mean": 12634
+  }
+ },
+ {
+  "id": 21,
+  "kind": "score",
+  "w": 8,
+  "h": 8,
+  "breeds": 6,
+  "moves": 24,
+  "goals": {
+   "score": 6600
+  },
+  "ice": [],
+  "crates": [],
+  "item_cols": [],
+  "stats": {
+   "target": 0.73,
+   "greedy_win": 0.71,
+   "random_win": 0.05,
+   "moves_left": 6.1,
+   "score_mean": 6478
+  }
+ },
+ {
+  "id": 22,
+  "kind": "score",
+  "w": 8,
+  "h": 8,
+  "breeds": 6,
+  "moves": 25,
+  "goals": {
+   "score": 7400
+  },
+  "ice": [],
+  "crates": [],
+  "item_cols": [],
+  "stats": {
+   "target": 0.64,
+   "greedy_win": 0.6,
+   "random_win": 0.02,
+   "moves_left": 5.6,
+   "score_mean": 7053
+  }
+ },
+ {
+  "id": 23,
+  "kind": "ice",
+  "w": 8,
+  "h": 8,
+  "breeds": 6,
+  "moves": 45,
+  "goals": {
+   "ice": true
+  },
+  "ice": [
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63
+  ],
+  "crates": [],
+  "item_cols": [],
+  "stats": {
+   "target": 0.62,
+   "greedy_win": 0.54,
+   "random_win": 0.09,
+   "moves_left": 20.2,
+   "score_mean": 11458
+  }
+ },
+ {
+  "id": 24,
+  "kind": "score",
+  "w": 8,
+  "h": 8,
+  "breeds": 6,
+  "moves": 26,
+  "goals": {
+   "score": 7900
+  },
+  "ice": [],
+  "crates": [],
+  "item_cols": [],
+  "stats": {
+   "target": 0.61,
+   "greedy_win": 0.56,
+   "random_win": 0.03,
+   "moves_left": 5.6,
+   "score_mean": 7496
+  }
+ },
+ {
+  "id": 25,
+  "kind": "items+ice",
+  "w": 8,
+  "h": 8,
+  "breeds": 6,
+  "moves": 45,
+  "goals": {
+   "ice": true,
+   "fish": 3,
+   "yarn": 1
+  },
+  "ice": [
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63
+  ],
+  "crates": [],
+  "item_cols": [
+   1,
+   3,
+   4,
+   6
+  ],
+  "stats": {
+   "target": 0.45,
+   "greedy_win": 0.24,
+   "random_win": 0.01,
+   "moves_left": 15.9,
+   "score_mean": 11085
+  }
+ },
+ {
+  "id": 26,
+  "kind": "ice+score",
+  "w": 8,
+  "h": 8,
+  "breeds": 6,
+  "moves": 45,
+  "goals": {
+   "ice": true
+  },
+  "ice": [
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63
+  ],
+  "crates": [],
+  "item_cols": [],
+  "stats": {
+   "target": 0.67,
+   "greedy_win": 0.52,
+   "random_win": 0.08,
+   "moves_left": 18,
+   "score_mean": 12029
+  }
+ },
+ {
+  "id": 27,
+  "kind": "items",
+  "w": 8,
+  "h": 8,
+  "breeds": 6,
+  "moves": 45,
+  "goals": {
+   "fish": 3,
+   "yarn": 1
+  },
+  "ice": [],
+  "crates": [],
+  "item_cols": [
+   1,
+   3,
+   4,
+   6
+  ],
+  "stats": {
+   "target": 0.58,
+   "greedy_win": 0.48,
+   "random_win": 0.03,
+   "moves_left": 18.5,
+   "score_mean": 9702
+  }
+ },
+ {
+  "id": 28,
+  "kind": "crates+ice",
+  "w": 8,
+  "h": 8,
+  "breeds": 6,
+  "moves": 45,
+  "goals": {
+   "ice": true,
+   "crates": true
+  },
+  "ice": [
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63
+  ],
+  "crates": [
+   11,
+   13,
+   15,
+   16,
+   21,
+   26,
+   31,
+   34,
+   35,
+   38,
+   42,
+   45,
+   46,
+   47,
+   51
+  ],
+  "item_cols": [],
+  "stats": {
+   "target": 0.56,
+   "greedy_win": 0.55,
+   "random_win": 0.06,
+   "moves_left": 16.8,
+   "score_mean": 12210
+  }
+ },
+ {
+  "id": 29,
+  "kind": "items+crates",
+  "w": 8,
+  "h": 8,
+  "breeds": 6,
+  "moves": 45,
+  "goals": {
+   "crates": true,
+   "fish": 3,
+   "yarn": 1,
+   "treat": 1
+  },
+  "ice": [],
+  "crates": [
+   11,
+   16,
+   17,
+   20,
+   24,
+   28,
+   37,
+   38,
+   42,
+   47,
+   51,
+   55
+  ],
+  "item_cols": [
+   1,
+   3,
+   4,
+   6
+  ],
+  "stats": {
+   "target": 0.55,
+   "greedy_win": 0.21,
+   "random_win": 0.05,
+   "moves_left": 16.3,
+   "score_mean": 11079
+  }
+ },
+ {
+  "id": 30,
+  "kind": "crates+ice",
+  "w": 8,
+  "h": 8,
+  "breeds": 6,
+  "moves": 35,
+  "goals": {
+   "ice": true,
+   "crates": true
+  },
+  "ice": [
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63
+  ],
+  "crates": [
+   9,
+   10,
+   12,
+   13,
+   14,
+   15,
+   16,
+   20,
+   21,
+   30,
+   34,
+   35,
+   40,
+   43,
+   53,
+   54
+  ],
+  "item_cols": [],
+  "stats": {
+   "target": 0.39,
+   "greedy_win": 0.33,
+   "random_win": 0.04,
+   "moves_left": 10.2,
+   "score_mean": 10636
+  }
+ }
+]

@@ -1,0 +1,17 @@
+# Unity
+CatMatch/Library/
+CatMatch/Temp/
+CatMatch/Logs/
+CatMatch/UserSettings/
+CatMatch/obj/
+CatMatch/Build/
+CatMatch/Builds/
+*.csproj
+*.sln
+*.slnx
+.vsconfig
+.vs/
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
